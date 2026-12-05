@@ -30,7 +30,7 @@ const config = {
             cards: [
                 {
                     type: "invitation",
-                    body: "Mrs. Farah Naz\ncordially invites you to join us for\n\n**Ijtema**\nInsha Allah\non 20th December 2026\nafter Namaz-e-Maghrib\n\n\n__followed by dinner__\n\n\nat Community Hall, Palm Spring\nPS Group, Kolkata"
+                    body: "Mrs. Farah Naz\ncordially invites you to join us for\n\n**Ijtema**\nInsha Allah\non 20th December 2026\nafter Namaz-e-Maghrib\n\n\n__followed by dinner__\n\n\nat Community Hall, Palm Spring\nPS Group, Kolkata\n\n~~Ladies only~~"
                 }
             ]
         },
